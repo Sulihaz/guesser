@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game">
+    <h1>Guess the Number kuta!</h1>
+
+    <p>Guess a number between 1 and 1000.
+    </p>
+    <p>You have 7 attempts.</p>
+
+    <input type="number" id="guess" min="1" max="1000">
+
+    <button onclick="checkGuess()">Submit</button>
+
+    <p id="message">keep guessing like good boy!</p>
+
+    <p>Attempts: <span id="count">0</span></p>
+
+    <button onclick="restartGame()">Restart Game</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
